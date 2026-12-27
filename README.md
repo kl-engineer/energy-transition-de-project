@@ -28,7 +28,7 @@ The project analyses long-term CO₂ emission trends from 1990 onwards and inves
   * Earnings structure: Net earning (NET)
   * Currency: Euro (EUR)
 * The selected series doesn't contain wages for EU27 for years 2007-2012. Therefore, wages will be analysed for years 2013 until 2024.
-* Taking all above informations into consideration:
+* Taking all above information into consideration:
   - CO2 analysis will be performed for years 1990-2024
   - Electricity prices analysis will be performed for years 2007-2024
   - Wages will be analysed for years 2013-2024
@@ -42,20 +42,20 @@ Energy-Transition-Data-Engineering-Project/
 ├── data/
 │   ├── raw/
 │   │   ├── owid_co2_data.csv
-│   │   └── eurostat_energy_prices.csv
+│   │   ├── eurostat_energy_prices.csv
 │   │   └── eurostat_wages.csv
 │   └── processed/
 │       ├── co2_poland_eu.csv
-│       └── electricity_prices_poland_eu.csv
-│       └── energy_transition_merged.csv
-│       └── eurostat_wages_processed.csv
+│       ├── electricity_prices_poland_eu.csv
+│       ├── energy_transition_merged.csv
+│       ├── eurostat_wages_processed.csv
 │       └── population_poland_eu.csv
 │
 ├── notebooks/
 │   ├── 01_co2_exploration.ipynb
 │   ├── 02_electricity_prices_exploration.ipynb
-│   └── 03_data_integration.ipynb
-│   └── 04_wages.ipynb
+│   ├── 03_data_integration.ipynb
+│   ├── 04_wages.ipynb
 │   └── 05_energy_affordability_analysis.ipynb
 │
 ├── src/
@@ -122,11 +122,11 @@ Link: https://ec.europa.eu/eurostat/databrowser/view/earn_nt_net/default/table?l
 
 ## ETL Pipeline Overview (planned structure)
 1. Extract
-   - Download datasets from OWiD via direct URL
+   - Download datasets from OWID via direct URL
    - Retrieve Eurostat datasets programmatically through the Eurostat API
 
 2. Transform
-   - Clean and standarize columns names
+   - Clean and standardize columns names
    - Handle missing values
    - Compute derived metrics (affordability index)
 
