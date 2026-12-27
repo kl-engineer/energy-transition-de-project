@@ -59,17 +59,21 @@ Energy-Transition-Data-Engineering-Project/
 │   └── 05_energy_affordability_analysis.ipynb
 │
 ├── src/
+│   ├── validation.py
 │
 ├── sql/
-│   ├── ddl/
+│   ├── DDL/
 │   │   └── create_tables.sql
-│   ├── validation/
+│   ├── Validation/
 │   │   └── data_quality_checks.sql
-│   └── analysis/
+│   └── Analysis/
 │       ├── co2_analysis.sql
 │       ├── electricity_price_analysis.sql
 │       ├── wages_analysis.sql
 │       └── affordability_analysis.sql
+│
+├── tests/
+│   ├── test_validation.py
 │
 ├── requirements.txt
 │
