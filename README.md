@@ -79,6 +79,10 @@ Energy-Transition-Data-Engineering-Project/
 │
 ├── .env.example
 │
+├── Dockerfile
+│
+├── .dockerignore
+│
 ├── .gitignore
 │
 └── README.md
