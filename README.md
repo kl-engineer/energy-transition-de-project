@@ -2,7 +2,7 @@
 The project analyses long-term CO₂ emission trends from 1990 onwards and investigates the relationship between emissions and household electricity affordability in Poland compared with the EU average. The analysis covers the period for which comparable electricity price data is available (2007–2024), while the affordability analysis is limited to 2013–2024 due to data availability.
 
 ## Project Objectives
-- Build a complete ETL pipeline using Python / Databricks.
+- Build a complete ETL pipeline using Python.
 - Collect and process data from Our World in Data and Eurostat.
 - Model and store data in a PostgreSQL warehouse.
 - Analyze long-term trends in:
@@ -60,6 +60,7 @@ Energy-Transition-Data-Engineering-Project/
 │
 ├── src/
 │   ├── validation.py
+│   └── etl.py
 │
 ├── sql/
 │   ├── DDL/
