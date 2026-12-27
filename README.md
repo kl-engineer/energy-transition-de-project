@@ -85,12 +85,15 @@ Energy-Transition-Data-Engineering-Project/
 ```
 
 ## Tech Stack
-- Python (Pandas, Psycopg, Dotenv, Matplotlib, PySpark)
-- Databricks
+- Python (Pandas, Psycopg, Dotenv, Matplotlib)
 - PostgreSQL
 - SQL
 - Git / GitHub
 - Jupyter Notebooks
+
+## Planned Technologies
+- PySpark
+- Databricks
 
 ## Data Sources
 - **Global Carbon Budget (2025)** - with major processing by *Our World in Data*.  
@@ -117,7 +120,7 @@ Link: https://ec.europa.eu/eurostat/databrowser/view/earn_nt_net/default/table?l
 - Average wage (EUR)
 - Electricity affordability index (kWh purchasable with annual modelled net earnings)
 
-## ETL Pipeline Overview
+## ETL Pipeline Overview (planned structure)
 1. Extract
    - Download datasets from OWiD via direct URL
    - Retrieve Eurostat datasets programmatically through the Eurostat API
